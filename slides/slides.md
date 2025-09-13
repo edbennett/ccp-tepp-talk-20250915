@@ -76,20 +76,6 @@ rather than improved it.
 
 -
 
-_An article about computational science in a scientific publication is **not** the scholarship itself, it is merely **advertising** of the scholarship. The actual scholarship is the complete software development environment and the complete set of instructions which generated the figures._
-
-&mdash;[attributed to Jon Claerbout, around 1995](https://statweb.stanford.edu/~wavelab/Wavelab_850/wavelab.pdf)
-
-Notes:
-"Claerbout" rhymes with "share shout".
-Returning to where we would like to be:
-many people view papers as the ultimate goal.
-But if they don't enable reproducibility,
-then it is the supporting work
-that forms the actual research.
-
----
-
 # Definitions
 
 -
@@ -163,20 +149,6 @@ Notes:
 Each of these terms has more detailed definitions;
 see the [FAIR Principles](https://www.go-fair.org/fair-principles/).
 
--
-
-## Persistent identifier
-
-- A long-lasting reference to an object.
-- Does not change even if the original moves.
-- Ideally, resolves in a web browser.
-
-![DOI](./images/doi.svg) <!-- .element class="fragment" -->
-
-Notes:
-You're probably familiar with DOIs as journals give them out for articles
-(since journals love to reorganise their websites).
-
 ---
 
 # Modest proposals
@@ -196,6 +168,50 @@ rather than hope it doesn't affect us.
 
 -
 
+<div style="position: inline-block; float: left; width: 49%;">
+
+![Photograph of CMS end-cap](./images/cms.jpg) <!-- .element width="40%" -->
+
+$\downarrow$
+
+![Photograph of a laptop](./images/laptop1.png) <!-- .element width="30%" -->
+
+$\downarrow$
+
+125.35 ± 0.15 GeV
+
+</div>
+
+<div style="position: inline-block; float: right; width: 49%; margin-bottom: 6.6px;">
+
+![Photograph of ATLAS calorimeter](./images/atlas.jpg) <!-- .element width="40%" -->
+
+$\downarrow$
+
+![Photograph of a laptop](./images/laptop2.png) <!-- .element width="28%" -->
+
+$\downarrow$
+
+125.11 ± 0.11 GeV
+
+</div>
+
+<div class="fragment" style="font-size: 24px;">
+
+[ATLAS image: Maximilien Brice, CERN • CC BY 4.0](https://commons.wikimedia.org/wiki/File:Installing_the_ATLAS_Calorimeter_-_edit1.jpg)
+
+</div>
+
+Notes:
+One way to deal with this is to build and analyse everything twice,
+independently.
+This is a good approach if you need to control for other factors as well,
+but doesn't immediately deal with what happens if two results differ,
+not does it lend confidence in work
+where there aren't sufficient resources for a second independent team.
+
+-
+
 ![Comic exhorting us to "automate ALL the things"](./images/automate.png)
 
 (with apologies to [Hyperbole and a Half](https://hyperboleandahalf.blogspot.com))
@@ -208,43 +224,6 @@ then it doesn't happen again
 (at least for that workflow).
 We miss an error,
 someone else can spot later exactly where we went wrong.
-
--
-
-[![Software Carpentry](./images/swc.svg) <!-- .element width="500px" -->](https://software-carpentry.org) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![Data Carpentry](./images/dc.svg) <!-- .element width="300px" -->](https://datacarpentry.org)
-
-Notes:
-This requires some programming.
-Fortunately,
-there are organisations that can help with learning to do so.
-
--
-
-[![Logo of the Data Stewards Network](./images/data-stewards.svg) <!-- .element width="400px" -->](https://datastewards.net/)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![Logo of the Society of Research Software Engineering](./images/socrse-knockout.png) <!-- .element width="400px" -->](https://society-rse.org)
-
-Notes:
-There is also professionalisation in those who look after data and software,
-and train researchers in how to do so.
-
--
-
-![Papers](./images/paper.jpg) <!-- .element width="100px"  vertical-align="middle" --> ![right arrow](./images/arrow.svg) ![DOI](./images/doi.svg) <!-- .element width="100px"  vertical-align="text-middle" --> 
-
-![Code](./images/photo_of_code.jpg) <!-- .element width="100px"  vertical-align="text-middle" --> <span class="fragment fade-in" data-fragment-index="1"> ![right arrow](./images/arrow.svg) ![DOI](./images/doi.svg) <!-- .element width="100px" vertical-align="text-middle" --></span>
-
-![Data](./images/photo_of_data.jpg) <!-- .element width="100px"  vertical-align="text-middle" --> <span class="fragment fade-in" data-fragment-index="1"> ![right arrow](./images/arrow.svg) ![DOI](./images/doi.svg) <!-- .element width="100px"  vertical-align="text-middle" --></span>
-
-Notes:
-You already get DOIs for your papers,
-both from the arXiv and from the journal.
-You can do the same thing for your data and the software workflows that process them.
-
--
-
-[![Screen shot of the article "the war over supercooled water"](./images/supercooled-water.png) <!-- .element width="1000px" -->](https://physicstoday.scitation.org/do/10.1063/pt.6.1.20180822a/full/)
-
-Notes:
-In 2011, a discrepancy was found between the results of two groups regarding computing the predited properties of an unexplored part of the phase diagram of water. One group wanted to understand the difference, the other ignored them and kept publishing anyway. In 2013, the former asked the latter for their code to try and understand the source of the discrepancy. They got no response. In 2016, the latter group published in Nature, with the phrase "scripts available on request". The former group asked again, and got nothing, until they approached the editors of Nature to ask the authors to keep their word. Once they had the code, within a week they had narrowed the differences in approach to a handful, and after a couple of months of testing they identified the issue. The more reticent group had made an unusual choice in their initial conditions for their Monte Carlo, and when this was done in the other setup, it gave a similar result. This was published in 2017, shortly after the PI of the latter group had passed away. Had both groups been fully open with their methodology, six years of arguments and bitterness would have been avoided, and everyone could have spent their time on more productive things.
 
 -
 
@@ -264,72 +243,322 @@ suggestions for improvement are welcome.
 
 -
 
-![Mathematica logo](./images/mathematica.png) <!-- .element height="200px" -->
+![Icon of a hand crossed out with a "no" symbol](./images/no-touchy.svg) <!-- .element width="600px" -->
 
 Notes:
-Like any other programming language,
-Mathematica code can be automated.
-It may require a change in the way you use it:
-if currently you are editing files by hand to change input parameters,
-you might look into defining functions and calling them from a wrapper file.
-Either way,
-your Mathematica notebooks and Wolfram Language scripts
-are valuable for others to understand your work,
-and should be published.
+Like a complex machine,
+any manual intervention in the process is likely to cause danger,
+in this case to the reproducibility and trustworthiness of the work.
+Resist the urge to manually modify raw data files,
+and keep input data in read-only directories that the workflow cannot modify.
+More generally,
+automation and sharing of analysis workflows
+cannot completely protect against people acting in bad faith;
+it can only increase trust in the process
+and enable understanding by others.
 
 -
 
-![Plot of M/M0 against Delta, showing blue and black points starting evenlt spaced, but merging pairwise at high Delta, leaving a single black ground state at 1.0.](./images/gg-plot.png) <!-- .element width="600px" -->
+![Papers](./images/paper.jpg) <!-- .element width="100px"  vertical-align="middle" --> ![right arrow](./images/arrow.svg) ![DOI](./images/doi.svg) <!-- .element width="100px"  vertical-align="text-middle" -->
+
+![Code](./images/photo_of_code.jpg) <!-- .element width="100px"  vertical-align="text-middle" --> <span class="fragment fade-in" data-fragment-index="1"> ![right arrow](./images/arrow.svg) ![DOI](./images/doi.svg) <!-- .element width="100px" vertical-align="text-middle" --></span>
+
+![Data](./images/photo_of_data.jpg) <!-- .element width="100px"  vertical-align="text-middle" --> <span class="fragment fade-in" data-fragment-index="1"> ![right arrow](./images/arrow.svg) ![DOI](./images/doi.svg) <!-- .element width="100px"  vertical-align="text-middle" --></span>
 
 Notes:
-Similarly,
-if you're putting numbers into a plot,
-then likely someone may at some point be interested in the values of those numbers.
-Publishing them as data allows others to make use of them
-without needing to hold a ruler up to your PDF.
+You already get DOIs for your papers,
+both from the arXiv and from the journal.
+You can do the same thing for your data and the software workflows that process them.
 
 -
 
-$$
-\begin{align}
-a(x) &= a_0 + a_1 x + \dots + a_{100} x^{100} \\\\
-b(x) &= b_0 + b_1 x + \dots + b_{100} x^{100} \\\\
-&\qquad\qquad\vdots \\\\
-z(x) &= z_0 + z_1 x + \dots + z_{100} x^{100}
-\end{align}
-$$
+![Snakemake logo](./images/snakemake.svg) <!-- .element width="100px" -->
+
+![Graph of a large number of inputs flowing into a decreasing number of outputs across five rows](./images/dwf-dag.svg) <!-- .element width="800px" -->
 
 Notes:
-Even if your work is purely analytical,
-it's worth thinking about
-whether a TeX or PDF file is the best way to share the results.
-If you're sharing equations with many terms,
-or numbers with decimal places that result from evaluating them,
-consider whether you could share these as data,
-either as supplementary material to a paper,
-or citable separately.
+But how do we automate a workflow to be sharable,
+so anyone can run it and get the same output?
+Workflow managers can help with this.
+Snakemake is an example of such a workflow manager.
+By defining a series of rules,
+each of which translates specified types of input to specified types of output,
+you can build up a workflow that takes in your raw data
+and outputs the files you want to publish.
 
 -
 
-![Four-panel comic, of two caped figures with swords facing off. The first, with "GOOD" on their chest, says "We could have been friends, you know." The second, says "No. We couldn't have.", opening their cape to reveal "PERFECT" on their chest.](./images/perfect-good.jpg) <!-- .element height="500px" -->
+~~~ snakemake
+plot_styles = "styles/paper.mplstyle"
 
-([Shen Comix](https://bsky.app/profile/shenanigansen.bsky.social/post/3ltwv2ueffc26))
+rule mpcac:
+    input:
+        data="raw_data/correlators.h5",
+        script="src/fit_mpcac.py",
+    output:
+        data="intermediary_data/{ensemble}/mpcac.json",
+        eff_mass_plot="intermediary_data/{ensemble}/mpcac_effmass.pdf",
+    conda:
+        "envs/fitting.yml"
+    shell:
+        (
+            "python {input.script} {input.data} --output_data {output.data} "
+            "--plot_file {output.eff_mass_plot} --plot_styles {plot_styles}"
+        )
+~~~
+<!-- .element style="height: 420px;" -->
+
+~~~ shellsession
+snakemake --cores 1 --use-conda intermediary_data/Nf2DB4M2/mpcac.json
+~~~
 
 Notes:
-The most important thing is to not let the perfect be the enemy of the good. Everyone is embarrassed about the quality of their code, but even imperfect code is better than a completely black box. You can work incrementally&mdash;perhaps in your next paper, you just dump all of the scripts you used on Zenodo and link them in the paper. Then in the next one, you could work to write more documentation to help others be able to run the full analysis without needing to ask you for details. Then you might work to automate it end to end. And then as you start new projects perhaps you take a little extra time to focus on the design of tools so they can be more reusable by others.
+In Snakemake,
+for each piece of functionality in your workflow,
+like "fit a correlator"
+or "plot a graph",
+you define a rule explaining what inputs it takes,
+what outputs it gives back,
+and how to run it.
+When you ask for a file,
+Snakemake works out what rule to run, and runs it.
 
----
+-
 
-# Poll
+~~~ snakemake
+rule all:
+    input:
+        "assets/plots/mpcac_scan.pdf",
+
+
+rule mpcac_scan_plot:
+    input:
+        data=expand("intermediary_data/{ensemble}/mpcac.json", ensemble=ensembles),
+        script="src/plot_mpcac.py",
+    output:
+        plot="assets/plots/mpcac_scan.pdf",
+    conda:
+        "envs/plotting.yml"
+    shell:
+        (
+            "python {input.script} {input.data} "
+            "--plot_file {output.plot} --plot_styles {plot_styles}"
+        )
+~~~
+<!-- .element style="height: 480px;" -->
+
+~~~ shellsession
+snakemake --cores 6 --use-conda
+~~~
+
+Notes:
+If you don't specify a file to build,
+Snakemake looks at the first rule in the file
+(similarly to `make`),
+which is conventionally called `all`.
+When you ask for a file that depends on many other files,
+Snakemake builds a directed acyclic graph
+(DAG)
+of the steps needed to achieve it,
+and then runs all of the needed steps.
+It can use multiple CPU cores to achieve this;
+it can also farm work out to clusters.
+
+-
+
+![Plot with default matplotlib style](./images/matplotlib-plot-default.svg) <!-- .element height="300px" -->
+
+![Plot styled to look like in a paper](./images/matplotlib-plot-paper.svg) <!-- .element height="300px" class="fragment" -->
+![Plot styled to have a dark background](./images/matplotlib-plot-dark.svg) <!-- .element height="300px" class="fragment" -->
+
+Notes:
+Here's a plot in the default Matplotlib plot style.
+What if we want it to be more consistent with our paper
+[click]
+or look good on a presentation with a dark background?
+[click]
+
+-
+
+<div style="float: left; width: 700px">
+
+```python
+$ head plot_script.py
+import matplotlib.pyplot as plt
+
+plt.rcParams["figure.figsize"] = (7, 4)
+plt.rcParams["font.size"] = 16
+plt.rcParams["axes.labelsize"] = 16
+plt.rcParams["legend.fontsize"] = 16
+plt.rcParams["lines.markersize"] = 2.0
+plt.rcParams["lines.linewidth"] = 0.8
+plt.rcParams["lines.markeredgewidth"] = 0.8
+plt.rcParams["font.family"] = "lmodern"
+plt.rcParams["text.usetex"] = True
+plt.rcParams["errorbar.capsize"] = 2
+```
+
+</div>
+
+<div style="float: right; width: 500px;" class="fragment">
+
+```python
+$ head paper.mplstyle
+figure.figsize: 7, 4
+font.size: 16
+axes.labelsize: 16
+legend.fontsize: 16
+lines.markersize: 2.0
+lines.linewidth: 0.8
+lines.markeredgewidth: 0.8
+font.family: lmodern
+text.usetex: True
+errorbar.capsize: 2
+
+$ head plot_script.py
+import matplotlib.pyplot as plt
+plt.style.use("./paper.mplstyle")
+```
+
+</div>
+
+Notes:
+One way to achieve this would be 
+to manually specify the sequence of formatting options
+in each Python script,
+or write a helper function to do this.
+[click]
+But a function to do this is already built into Matplotlib:
+you can define a style file containing all your preferences,
+and load it in one line each time you plot.
+You don't have to use Matplotlib of course;
+similar functionality is built into most plotting tools.
+The important thing is that you are not manually massaging data.
+
+-
+
+<pre>
+Ensemble M1:
+mass: 3.1415 ± 0.0926
+decay constant: 5.35897 ± 0.00932
+Ensemble M2:
+mass: 3.84626 ± 0.04338
+decay constant: 3.27950 ± 0.00288
+Ensemble M3:
+mass: 4.1971 ± 0.6939
+decay constant: 9.3751 ± 0.0582
+Ensemble M4:
+mass: 0.97494 ± 0.04592
+decay constant: 3.078 ± 0.164
+</pre>
+
+</div>
+
+$\downarrow$
+
+<div>
+
+<table>
+<tr><th>Ensemble</th><th>$m$</th><th>$f$</th></tr>
+<tr><td>M1</td><td><span class="fragment">0.3142(93)</span></td><td><span class="fragment">5.3590(93)</span></td></tr>
+<tr><td>M2</td><td><span class="fragment">3.846(43)</span></td><td><span class="fragment">3.2795(29)</span></td></tr>
+<tr><td>M3</td><td><span class="fragment">4.20(69)</span></td><td><span class="fragment">9.375(58)</span></td></tr>
+<tr><td>M4</td><td><span class="fragment">0.975(46)</span></td><td><span class="fragment">3.08(16)</span></td></tr>
+</table>
+
+</div>
+
+Notes:
+What about tables?
+In a manual workflow,
+you might consider transcribing number by hand into your LaTeX documents
+from a log file like the one at the top,
+or you might drag a CSV file into a table generator,
+and copy and paste the result into your paper.
+But there's a more automated, reproducible way to do this too.
+
+-
+
+```python
+df.to_latex("assets/tables/table1.tex")
+```
+
+$\downarrow$
+
+```tex
+\begin{table}
+    \caption{A spectrum.}
+    \input{assets/tables/table1.tex}
+\end{table}
+```
+
+Notes:
+Your code can output a LaTeX file directly,
+and the resulting file can be read in from your paper.
+
+-
+
+<div class="r-stack" style="float: left;">
+
+![A paper extract with the text "We find that $g_\mu = 0.0314(15)."](./images/implausible-result.svg) <!-- .element class="fragment fade-out" data-fragment-index="3" width="450px" -->
+
+![A paper extract with the text "We find that $g_\mu = 0.0271(82)."](./images/different-implausible-result.svg) <!-- .element class="fragment current-visible" data-fragment-index="3" width="450px" -->
+
+</div>
+
+<div style="float: right;">
+
+<div class="r-stack" style="width: 600px;">
+
+```tex
+\newcommand \gmuResultFinal 0.0314(15)
+```
+<!-- .element class="fragment current-visible" data-fragment-index="2" -->
+
+```tex
+\newcommand \gmuResultFinal 0.0271(82)
+```
+<!-- .element class="fragment current-visible" data-fragment-index="3" -->
+
+</div>
+
+$\downarrow$ <!-- .element class="fragment" data-fragment-index="2" -->
+
+```tex
+\input{definitions.tex}
+
+\begin{document}
+We find that $g_\mu = \gmuResultFinal$.
+```
+<!-- .element class="fragment" data-fragment-index="2" -->
+
+
+Notes:
+We can take this a step further.
+Frequently we want to quote numbers in the text of our documents.
+Since these numbers will usually be the result of our analysis workflow,
+we'd prefer if they could be generated automatically.
+In particular,
+if you quote many numbers in the text,
+or quote one number in many places,
+it can be challenging to keep them all consistent by hand
+as the analysis is updated.
+Similarly to tables,
+we output a `.tex` file,
+[click]
+but in this case we use `\newcommand` to define a macro
+that we can use wherever we want to quote a particular number.
+When the workflow is re-run,
+[click]
+updating the `.tex` file will update the numbers everywhere they are used.
 
 ---
 
 ## Conclusions
 
-Sharing workflows and data
+Automating and sharing your workflows
 
 - brings us closer to the ideals forming the basis of the scientific method
-- is increasingly required by funders
 - helps others to understand and build on your work
 - is not free, but has high benefit:cost
 - is easier when making use of guidance
